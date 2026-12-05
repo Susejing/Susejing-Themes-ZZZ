@@ -1,7 +1,7 @@
 {
   "id": "susejing-themes-zzz",
   "name": "Susejing ZZZ",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -9,11 +9,16 @@
   "author": "Susejing",
   "homepage": "https://github.com/Susejing/Susejing-Themes-ZZZ",
   "hosts": [],
-  "categories": ["themes"],
+  "categories": [
+    "themes"
+  ],
   "appThemes": [
     {
       "id": "zzz-jane-doe",
-      "name": {"es": "ZZZ • Jane Doe", "en": "ZZZ • Jane Doe"},
+      "name": {
+        "es": "ZZZ • Jane Doe",
+        "en": "ZZZ • Jane Doe"
+      },
       "colors": {
         "accent": "#C2410C",
         "onAccent": "#FFF7ED",
@@ -28,16 +33,43 @@
         "outline": "#9A3412",
         "border": "#C2410C"
       },
-      "background": {"image": {"asset": "jane-doe", "fit": "top", "dim": 0.55}},
-      "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16},
-      "style": {"gloss": 0.30},
-      "layout": {"hero": "framed", "rail": "floating"},
-      "assets": [{"id": "jane-doe", "path": "jane-doe.webp", "sha256": "787cd614957b443eb4023444b8780dedf56c13a6c74d91981c39be403ee2f485", "bytes": 122478}],
-      "adjustable": {"background": true}
+      "background": {
+        "image": {
+          "asset": "jane-doe",
+          "fit": "top",
+          "dim": 0.55
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "jane-doe",
+          "path": "jane-doe.webp",
+          "sha256": "787cd614957b443eb4023444b8780dedf56c13a6c74d91981c39be403ee2f485",
+          "bytes": 122478
+        }
+      ],
+      "adjustable": {
+        "background": true
+      }
     },
     {
       "id": "zzz-nicole-pink",
-      "name": {"es": "ZZZ • Nicole Neon", "en": "ZZZ • Nicole Neon"},
+      "name": {
+        "es": "ZZZ • Nicole Neon",
+        "en": "ZZZ • Nicole Neon"
+      },
       "colors": {
         "accent": "#BE185D",
         "onAccent": "#FDF2F8",
@@ -52,16 +84,43 @@
         "outline": "#9D174D",
         "border": "#BE185D"
       },
-      "background": {"image": {"asset": "nicole-pink", "fit": "top", "dim": 0.54}},
-      "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16},
-      "style": {"gloss": 0.30},
-      "layout": {"hero": "framed", "rail": "floating"},
-      "assets": [{"id": "nicole-pink", "path": "nicole-pink.webp", "sha256": "86eadf061f396b7db2e2c0d60ff1fa0f080a37b14e78d4fcce72bba4a790827e", "bytes": 131128}],
-      "adjustable": {"background": true}
+      "background": {
+        "image": {
+          "asset": "nicole-pink",
+          "fit": "top",
+          "dim": 0.54
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "nicole-pink",
+          "path": "nicole-pink.webp",
+          "sha256": "86eadf061f396b7db2e2c0d60ff1fa0f080a37b14e78d4fcce72bba4a790827e",
+          "bytes": 131128
+        }
+      ],
+      "adjustable": {
+        "background": true
+      }
     },
     {
       "id": "zzz-cunning-hares",
-      "name": {"es": "ZZZ • Cunning Hares", "en": "ZZZ • Cunning Hares"},
+      "name": {
+        "es": "ZZZ • Cunning Hares",
+        "en": "ZZZ • Cunning Hares"
+      },
       "colors": {
         "accent": "#4D7C0F",
         "onAccent": "#F7FEE7",
@@ -76,16 +135,43 @@
         "outline": "#3F6212",
         "border": "#4D7C0F"
       },
-      "background": {"image": {"asset": "cunning-hares", "fit": "cover", "dim": 0.58}},
-      "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16},
-      "style": {"gloss": 0.30},
-      "layout": {"hero": "framed", "rail": "floating"},
-      "assets": [{"id": "cunning-hares", "path": "cunning-hares.webp", "sha256": "a980e040cc51f19193f0e15575832dc626aab8256751afd7fd4dd436d92062aa", "bytes": 180518}],
-      "adjustable": {"background": true}
+      "background": {
+        "image": {
+          "asset": "cunning-hares",
+          "fit": "cover",
+          "dim": 0.58
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "cunning-hares",
+          "path": "cunning-hares.webp",
+          "sha256": "a980e040cc51f19193f0e15575832dc626aab8256751afd7fd4dd436d92062aa",
+          "bytes": 180518
+        }
+      ],
+      "adjustable": {
+        "background": true
+      }
     },
     {
       "id": "zzz-hoshimi-miyabi",
-      "name": {"es": "ZZZ • Hoshimi Miyabi", "en": "ZZZ • Hoshimi Miyabi"},
+      "name": {
+        "es": "ZZZ • Hoshimi Miyabi",
+        "en": "ZZZ • Hoshimi Miyabi"
+      },
       "colors": {
         "accent": "#B45309",
         "onAccent": "#FFFBEB",
@@ -100,16 +186,43 @@
         "outline": "#92400E",
         "border": "#B45309"
       },
-      "background": {"image": {"asset": "hoshimi-miyabi", "fit": "top", "dim": 0.52}},
-      "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16},
-      "style": {"gloss": 0.30},
-      "layout": {"hero": "framed", "rail": "floating"},
-      "assets": [{"id": "hoshimi-miyabi", "path": "hoshimi-miyabi.webp", "sha256": "18b6427c41bfeea3f6648db75efe243045a544c867981d984964927280293cc6", "bytes": 198290}],
-      "adjustable": {"background": true}
+      "background": {
+        "image": {
+          "asset": "hoshimi-miyabi",
+          "fit": "top",
+          "dim": 0.52
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "hoshimi-miyabi",
+          "path": "hoshimi-miyabi.webp",
+          "sha256": "18b6427c41bfeea3f6648db75efe243045a544c867981d984964927280293cc6",
+          "bytes": 198290
+        }
+      ],
+      "adjustable": {
+        "background": true
+      }
     },
     {
       "id": "zzz-proxy-bench",
-      "name": {"es": "ZZZ • Proxy Bench", "en": "ZZZ • Proxy Bench"},
+      "name": {
+        "es": "ZZZ • Proxy Bench",
+        "en": "ZZZ • Proxy Bench"
+      },
       "colors": {
         "accent": "#1D4ED8",
         "onAccent": "#DBEAFE",
@@ -124,16 +237,43 @@
         "outline": "#1E40AF",
         "border": "#1D4ED8"
       },
-      "background": {"image": {"asset": "proxy-bench", "fit": "top", "dim": 0.54}},
-      "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16},
-      "style": {"gloss": 0.30},
-      "layout": {"hero": "framed", "rail": "floating"},
-      "assets": [{"id": "proxy-bench", "path": "proxy-bench.webp", "sha256": "f3a924ef7ab505fc0189a4c5a6cc3a274d4fca0359ef32929ea8d5d320f82e89", "bytes": 140770}],
-      "adjustable": {"background": true}
+      "background": {
+        "image": {
+          "asset": "proxy-bench",
+          "fit": "top",
+          "dim": 0.54
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "proxy-bench",
+          "path": "proxy-bench.webp",
+          "sha256": "f3a924ef7ab505fc0189a4c5a6cc3a274d4fca0359ef32929ea8d5d320f82e89",
+          "bytes": 140770
+        }
+      ],
+      "adjustable": {
+        "background": true
+      }
     },
     {
       "id": "zzz-anby-neon",
-      "name": {"es": "ZZZ • Anby Neon", "en": "ZZZ • Anby Neon"},
+      "name": {
+        "es": "ZZZ • Anby Neon",
+        "en": "ZZZ • Anby Neon"
+      },
       "colors": {
         "accent": "#4D7C0F",
         "onAccent": "#F7FEE7",
@@ -148,16 +288,43 @@
         "outline": "#3F6212",
         "border": "#4D7C0F"
       },
-      "background": {"image": {"asset": "anby-neon", "fit": "top", "dim": 0.50}},
-      "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16},
-      "style": {"gloss": 0.30},
-      "layout": {"hero": "framed", "rail": "floating"},
-      "assets": [{"id": "anby-neon", "path": "anby-neon.webp", "sha256": "a4be3ad5c0c4dda566c7d7e8a68b90244d23eaf70f108408851f3dc2365c93ac", "bytes": 61950}],
-      "adjustable": {"background": true}
+      "background": {
+        "image": {
+          "asset": "anby-neon",
+          "fit": "top",
+          "dim": 0.5
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "anby-neon",
+          "path": "anby-neon.webp",
+          "sha256": "a4be3ad5c0c4dda566c7d7e8a68b90244d23eaf70f108408851f3dc2365c93ac",
+          "bytes": 61950
+        }
+      ],
+      "adjustable": {
+        "background": true
+      }
     },
     {
       "id": "zzz-soukaku",
-      "name": {"es": "ZZZ • Soukaku", "en": "ZZZ • Soukaku"},
+      "name": {
+        "es": "ZZZ • Soukaku",
+        "en": "ZZZ • Soukaku"
+      },
       "colors": {
         "accent": "#0369A1",
         "onAccent": "#F0F9FF",
@@ -172,16 +339,43 @@
         "outline": "#0C4A6E",
         "border": "#0369A1"
       },
-      "background": {"image": {"asset": "soukaku", "fit": "top", "dim": 0.52}},
-      "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16},
-      "style": {"gloss": 0.30},
-      "layout": {"hero": "framed", "rail": "floating"},
-      "assets": [{"id": "soukaku", "path": "soukaku.webp", "sha256": "dd172039925560bf2d7ad6f66885b183939b7a1cb00425e9b5068c6cc2dcb0c0", "bytes": 116296}],
-      "adjustable": {"background": true}
+      "background": {
+        "image": {
+          "asset": "soukaku",
+          "fit": "top",
+          "dim": 0.52
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "soukaku",
+          "path": "soukaku.webp",
+          "sha256": "dd172039925560bf2d7ad6f66885b183939b7a1cb00425e9b5068c6cc2dcb0c0",
+          "bytes": 116296
+        }
+      ],
+      "adjustable": {
+        "background": true
+      }
     },
     {
       "id": "zzz-victoria-night",
-      "name": {"es": "ZZZ • Victoria Night", "en": "ZZZ • Victoria Night"},
+      "name": {
+        "es": "ZZZ • Victoria Night",
+        "en": "ZZZ • Victoria Night"
+      },
       "colors": {
         "accent": "#9F1239",
         "onAccent": "#FFF1F2",
@@ -196,12 +390,49 @@
         "outline": "#9F1239",
         "border": "#BE123C"
       },
-      "background": {"image": {"asset": "victoria-night", "fit": "top", "dim": 0.55}},
-      "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16},
-      "style": {"gloss": 0.30},
-      "layout": {"hero": "framed", "rail": "floating"},
-      "assets": [{"id": "victoria-night", "path": "victoria-night.webp", "sha256": "cc9bb8dd9030a979d68299b2e529446cbb3ee824d48a88ac85c00481bb8560f7", "bytes": 120988}],
-      "adjustable": {"background": true}
+      "background": {
+        "image": {
+          "asset": "victoria-night",
+          "fit": "top",
+          "dim": 0.55
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "victoria-night",
+          "path": "victoria-night.webp",
+          "sha256": "cc9bb8dd9030a979d68299b2e529446cbb3ee824d48a88ac85c00481bb8560f7",
+          "bytes": 120988
+        }
+      ],
+      "adjustable": {
+        "background": true
+      }
     }
-  ]
+  ],
+  "capabilities": [
+    "screen"
+  ],
+  "screen": {
+    "label": "Susejing ZZZ",
+    "labelEn": "Susejing ZZZ",
+    "icon": "palette",
+    "menuOpens": "screen",
+    "opensFrom": [
+      "menu",
+      "settings"
+    ]
+  }
 }
